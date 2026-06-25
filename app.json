@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "kpop-korean",
+    "name": "Nuri",
     "slug": "kpop-korean",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -9,9 +9,11 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nuri.kpopkorean"
     },
     "android": {
+      "package": "com.nuri.kpopkorean",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -43,6 +45,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "23970294-c34b-4a55-806d-fcad959dbbe8"
+      }
+    },
+    "owner": "riyakulkarni"
   }
 }

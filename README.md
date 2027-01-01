@@ -1,50 +1,16 @@
-# Welcome to your Expo app 👋
+Nuri — Contextual Korean Learning App Through K-Pop & Video Clips
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+👉 Open the Live Interactive Prototype Here https://riyavkulkarni07-sudo.github.io/nuri/ (Works directly in your mobile or desktop browser—no setup required)
+Nuri is an interactive mobile web prototype that teaches conversational Korean using timestamped K-Pop video clips—replacing rigid textbook drills with contextual sentence breakdowns, natural phrasing tips, and active-recall quizzes.
 
-## Get started
+Key Features
 
-1. Install dependencies
+• Artist & Grammar Discovery: Resume in-progress lessons, search by artist, vocabulary, or grammar pattern (-고 있다, -아/어서, -지 마세요), and track learning streaks.
+• Clip-Based Immersion: Watch real video clips (BANGTAN BOMB / BANGTANTV) with instant line-replay controls (▶ Replay line) and synced Hangul, romanization, and English translations.
+• Tap-to-Break-Down Chunks: Tap individual sentence chunks to inspect root verbs, grammar rules, and "Sound natural" cultural usage insights.
+• Comprehension Checks & Progress Tracking: Reinforce new vocabulary with interactive multiple-choice quizzes and lesson-completion recaps.
 
-   ```bash
-   npm install
-   ```
+Tech & Status
 
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+• Built with: HTML, CSS, JavaScript, YouTube Media Integration, AI-Assisted Prototyping
+• Status: Complete interactive UI & learning-flow prototype (v3)
